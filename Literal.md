@@ -1,6 +1,6 @@
 #Literal
 
-A Literal is the simplest sentence.  It is treated as an operator with no arguments
+A Literal is the simplest <Sentence>.  It is treated as an operator with no arguments
 
 Examples:
 ```
