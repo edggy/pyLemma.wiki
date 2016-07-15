@@ -1,1 +1,1 @@
-[Getting Started: Basic Usage](Getting Started: Basic Usage)
+[Getting Started: Basic Usage](Basic Usage)
