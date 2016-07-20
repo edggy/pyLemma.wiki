@@ -1,4 +1,4 @@
-#Getting Started - Basic Usage
+#Getting Started: Basic Usage
 This is for basic usage of pyLemma, i.e. you already have printers, parsers and inference rules to use
 
 For more advanced usage of pyLemma see [Advanced Usage](Advanced Usage) or [API Usage](API Usage)
