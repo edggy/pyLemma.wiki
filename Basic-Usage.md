@@ -1,7 +1,7 @@
 #Getting Started: Basic Usage
 This is for basic usage of pyLemma, i.e. you already have printers, parsers and inference rules to use
 
-For more advanced usage of pyLemma see [Advanced Usage](Advanced Usage) or [API Usage](API Usage)
+For more advanced usage of pyLemma see [Inference Rules](Inference Rules) or the [API](API)
 
 Before continuing please look at the [Notation](Notation) page to understand the notation used if you haven't already
 
