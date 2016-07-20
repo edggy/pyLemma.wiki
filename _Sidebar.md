@@ -1,2 +1,8 @@
 * [Tutorials](Tutorials)
     * [Getting Started: Basic Usage](Basic Usage)
+* [API](API)
+    * [Sentence](API: Sentence)
+    * [Proof](API: Proof)
+    * [Inference Rule](API: Inference Rule)
+    * [Printers](API: Printers)
+    * [Parsers](API: Parsers)
