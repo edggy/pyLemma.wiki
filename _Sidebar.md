@@ -1,1 +1,2 @@
-[Getting Started: Basic Usage](Basic Usage)
+* [Tutorials](Tutorials)
+    * [Getting Started: Basic Usage](Basic Usage)
