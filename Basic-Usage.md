@@ -3,6 +3,8 @@ This is for basic usage of pyLemma, i.e. you already have printers, parsers and 
 
 For more advanced usage of pyLemma see [Advanced Usage](Advanced Usage) or [API Usage](API Usage)
 
+Before continuing please look at the [Notation](Notation) page to understand the notation used if you haven't already
+
 First, let's look at some inference rules from the system F using the default parsers:
 ```
 inference              #- This denotes the start of an inference
