@@ -9,14 +9,14 @@ First, let's look at some inference rules from the system F using the default pa
 ```
 inference              #- This denotes the start of an inference
 Or Intro Left          #- This denotes the name of the inference
-?A                     #- The ? interprets the symbol as a variable
+@A                     #- The @ interprets the symbol as a wff
 #----                  #- This is a comment, '#' comments out the rest of the line
-or(?A,?B)              #- This is the conclusion because it is the last line
+or(@A,@B)              #- This is the conclusion because it is the last line
 done                   #- This concludes the inference rule
 ```
 
 Let's break down what this means:
-The important lines are the 3rd and 4th lines.  They mean that if we have any sentence '?A' then we can conclude 'or(?A, ?B)' where '?B' is any sentence, but '?A' must be the same as line 3
+The important lines are the 3rd and 4th lines.  They mean that if we have any sentence '@A' then we can conclude 'or(@A, @B)' where '@B' is any sentence, but '@A' must be the same as line 3
 
 Here is an example from a proof:
 ```
