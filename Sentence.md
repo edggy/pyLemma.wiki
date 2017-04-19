@@ -1,4 +1,4 @@
-#Sentence
+# Sentence
 
 This is a Formal Sentence which is defined as:
 > A finite sequence of symbols from a given alphabet that is part of a formal language
