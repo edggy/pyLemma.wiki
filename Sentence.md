@@ -20,7 +20,7 @@ Examples:
 
 Note: Quotes around a string in the examples means it needs to be parsed 
 
-##Constructor
+## Constructor
 To instantiate a Sentence pass it an operator and any number of arguments
 
 Examples:
@@ -29,14 +29,14 @@ sen1 = Sentence('and', 'A', 'B')     -  'and(A, B)'
 sen2 = Sentence('or', sen1, 'C')     -  'or(and(A, B), C)'
 ```
 
-##Printers
+## Printers
 By default a Sentence uses printers.prefixSentencePrinter to display a sentence
 
 [@see Sentence Printers](Sentence Printers)
 
-##Comparisons
+## Comparisons
 
-###Map Into
+### Map Into
 Most of the comparison operators depend on the Map Into function
 
 A Sentence maps into another sentence if there are valid substitutions to transform the first into the second
@@ -58,7 +58,7 @@ Sen1            Sen2                       Sen1.mapInto(Sen2)
 '@and(?Q)'    - 'and(A, B, C, D)'        - {'@and':'and(A, B, C, D)', '?Q':'A'}
 ```
 
-###<=
+### <=
 A sentence is '<=' another sentence if there exists a mapping of variables to sentences such that when you make the substitution in the smaller sentence it equals the larger sentence.  i.e. self.mapInto(other) is not None
 
 Examples:
