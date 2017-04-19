@@ -1,4 +1,4 @@
-#Notation
+# Notation
 
 Here is the notation used in this documentation
 
