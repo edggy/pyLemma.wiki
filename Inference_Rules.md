@@ -1,4 +1,4 @@
-#Inference Rules
+# Inference Rules
 
 This is a tutorial on how to create your own Inference Rules
 
@@ -8,7 +8,7 @@ An Inference Rule is an assumption that we make that we can easily follow
 
 In this tutorial we will make a new inference rules, one of the [DeMorgan's Laws](https://en.wikipedia.org/wiki/De_Morgan%27s_laws)
 
-##Example 1:  'not(and(P, Q))' therefore 'or(not(P), not(Q))'
+## Example 1:  'not(and(P, Q))' therefore 'or(not(P), not(Q))'
 
 ```
 inference              - The word 'inference' to denote the start of the rule
