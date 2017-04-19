@@ -4,6 +4,6 @@
 * [API](API)
     * [Sentence](API_Sentence)
     * [Proof](API_Proof)
-    * [Inference Rule](API_Inference Rule)
+    * [Inference Rule](API_Inference_Rule)
     * [Printers](API_Printers)
     * [Parsers](API_Parsers)
