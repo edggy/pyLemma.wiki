@@ -1,10 +1,10 @@
 # Tutorials
 
 ## Basic Proof Tools
-[Getting Started: Basic Usage](Basic_Usage)
+* [Getting Started: Basic Usage](Basic_Usage)
 
 ## Inference Rules
-[Inference Rules](Inference_Rules)
+* [Inference Rules](Inference_Rules)
 
 ## API
-[API](API)
+* [API](API)
