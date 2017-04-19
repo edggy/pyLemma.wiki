@@ -1,9 +1,11 @@
-#Getting Started: Basic Usage
+# Getting Started: Basic Usage
 This is for basic usage of pyLemma, i.e. you already have printers, parsers and inference rules to use
 
 For more advanced usage of pyLemma see [Inference Rules](Inference Rules) or the [API](API)
 
 Before continuing please look at the [Notation](Notation) page to understand the notation used if you haven't already
+
+The include keyword allows system variables.  It is recommended to define the "Lemma" system variable to point to the Examples directory.  This is used in many of the examples, like: "$Lemma/Rules/F Rules"
 
 First, let's look at some inference rules from the system F using the default parsers:
 ```
